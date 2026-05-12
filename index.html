@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linkedin </title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+
+    <img class="logo" src="img/Captura de pantalla 2026-05-11 181746.png" alt="">
+
+</nav>
+
+    <div class="container">
+
+
+        <h1>Iniciar sesión</h1>
+
+        <button class="google">
+                  <img class="logo2" src="img/image.png" alt="">
+            Continue with Google
+        </button>
+
+        <button class="apple">
+
+            <img class="logo3" src="img/R.png" alt="">
+            Iniciar sesión con Apple
+        </button>
+
+        <div class="line">
+            <hr>
+            <span>o</span>
+            <hr>
+        </div>
+
+        <input id="user" type="text" placeholder="Email o teléfono">
+
+        <div class="password-box">
+
+            <input id="password" type="password" placeholder="Contraseña">
+
+            <span onclick="showPassword()">Mostrar</span>
+
+        </div>
+
+        <a href="#">¿Has olvidado tu contraseña?</a>
+
+        <div class="remember">
+
+            <input type="checkbox">
+
+            <label>Mantener la sesión iniciada</label>
+
+        </div>
+
+        <button id="button" class="login" onclick="Login()">
+            Iniciar sesión
+        </button>
+
+        <p id="mensaje"></p>
+
+        <p id="intentos"></p>
+
+    </div>
+
+</body>
+
+<script src="js/index.js"></script>
+
+</html>
